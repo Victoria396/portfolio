@@ -1,5 +1,9 @@
 # Portfolio
 
-Responsive first-screen implementation of the portfolio design.
+Responsive portfolio website built with plain HTML, CSS, and JavaScript.
 
-Open `index.html` directly in a browser, or run `py -m http.server 8000` from this directory and visit http://localhost:8000. The site uses plain HTML, CSS, and JavaScript with no build step or dependencies. Social, navigation, and résumé links are temporary placeholders until their final URLs are provided.
+- `index.html` contains the landing page and the continuously scrolling concepts preview.
+- `concepts/index.html` shows the concepts as large images in a vertical list.
+- `concepts.js` is the shared concepts catalog. Use `type: "image"` for PNG/JPG/GIF/WebP and `type: "video"` with a source and poster for MP4/WebM animations.
+
+Open `index.html` directly in a browser, or run `py -m http.server 8000` from this directory and visit http://localhost:8000. Social and résumé links remain temporary placeholders until their final URLs are provided.

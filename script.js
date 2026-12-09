@@ -9,6 +9,8 @@ const copy = {
     about: "Обо мне",
     contacts: "Контакты",
     resume: "Скачать резюме",
+    conceptsHeading: "Концепты",
+    viewConcepts: "Смотреть все концепты",
     intro: "Проектирую понятные интерфейсы для [тип продуктов или сфера]. Помогаю пользователям решать задачи, а командам — превращать сложные сценарии в последовательный продуктовый опыт",
     placeholder: "Ссылка скоро появится",
   },
@@ -22,6 +24,8 @@ const copy = {
     about: "About me",
     contacts: "Contact",
     resume: "Download résumé",
+    conceptsHeading: "Concepts",
+    viewConcepts: "See all concepts",
     intro: "I design clear interfaces for [product types or industry]. I help people get things done and teams turn complex flows into a consistent product experience.",
     placeholder: "This link will be added soon",
   },
@@ -30,11 +34,12 @@ const copy = {
 const languageSwitch = document.querySelector(".language-switch");
 const languageLabel = document.querySelector(".language-label");
 const toast = document.querySelector(".toast");
-let language = "ru";
+let language = localStorage.getItem("portfolio-language") || "ru";
 let toastTimer;
 
 function setLanguage(nextLanguage) {
   language = nextLanguage;
+  localStorage.setItem("portfolio-language", language);
   const strings = copy[language];
   document.documentElement.lang = language;
   languageLabel.textContent = strings.language;
@@ -65,6 +70,7 @@ function showPlaceholder() {
 }
 
 languageSwitch.addEventListener("click", () => setLanguage(language === "ru" ? "en" : "ru"));
+setLanguage(language);
 
 document.querySelectorAll("[data-placeholder-link]").forEach((link) => {
   link.addEventListener("click", (event) => {

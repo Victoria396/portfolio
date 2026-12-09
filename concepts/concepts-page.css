@@ -1,0 +1,67 @@
+.concepts-page-body {
+  min-height: 100vh;
+  background: var(--paper);
+}
+
+.concepts-page {
+  width: min(100% - 64px, 1280px);
+  margin-inline: auto;
+  padding-block: 32px 72px;
+}
+
+.concepts-page__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 44px;
+}
+
+.concepts-page__back {
+  width: fit-content;
+  font-size: 16px;
+  transition: color 180ms ease;
+}
+
+.concepts-page__back:hover { color: var(--accent); }
+
+.concepts-page__heading {
+  margin: 0 0 32px;
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.concepts-list {
+  display: grid;
+  gap: 32px;
+}
+
+.concepts-list__item {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.concepts-list__item img,
+.concepts-list__item video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2880 / 2048;
+  object-fit: contain;
+}
+
+@media (max-width: 680px) {
+  .concepts-page {
+    width: min(100% - 32px, 1280px);
+    padding-block: 20px 48px;
+  }
+
+  .concepts-page__header { margin-bottom: 32px; }
+  .concepts-page__back { font-size: 14px; }
+  .concepts-page__heading { margin-bottom: 20px; }
+  .concepts-list { gap: 20px; }
+}

@@ -12,8 +12,9 @@
     <link rel="stylesheet" href="./styles.css" />
     <script src="./script.js" defer></script>
   </head>
-  <body>
-    <main class="hero" aria-labelledby="hero-name">
+  <body data-asset-root="./public/assets/concepts/">
+    <main aria-labelledby="hero-name">
+      <section class="hero" aria-label="Знакомство">
       <header class="site-header">
         <nav class="socials" aria-label="Социальные сети">
           <a class="icon-link" href="#" data-placeholder-link aria-label="HeadHunter — ссылка скоро появится" title="HeadHunter">
@@ -31,7 +32,7 @@
         </nav>
 
         <nav class="primary-nav" aria-label="Основная навигация">
-          <a href="#" data-placeholder-link data-copy="concepts">Концепты</a>
+          <a href="#concepts" data-copy="concepts">Концепты</a>
           <a href="#" data-placeholder-link data-copy="cases">Кейсы</a>
           <a href="#" data-placeholder-link data-copy="about">Обо мне</a>
           <a href="#" data-placeholder-link data-copy="contacts">Контакты</a>
@@ -62,6 +63,16 @@
       </div>
 
       <p class="toast" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="concepts-section" id="concepts" aria-labelledby="concepts-heading">
+        <h2 class="concepts-heading" id="concepts-heading" data-copy="conceptsHeading">Концепты</h2>
+        <div class="concepts-marquee" role="group" aria-label="Бегущая лента концептов">
+          <div class="concepts-marquee__track" data-concepts-marquee></div>
+        </div>
+        <a class="concepts-button" href="./concepts/" data-copy="viewConcepts">Смотреть все концепты</a>
+      </section>
     </main>
+    <script src="./concepts.js" defer></script>
   </body>
 </html>
