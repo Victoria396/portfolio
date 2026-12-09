@@ -47,7 +47,6 @@ function setLanguage(nextLanguage) {
   document.querySelector(".primary-nav").setAttribute("aria-label", strings.navLabel);
   document.querySelector(".socials").setAttribute("aria-label", strings.socialsLabel);
   document.querySelector("#hero-name").textContent = language === "ru" ? "Виктория Портнова" : "Victoria Portnova";
-  document.querySelector(".role").textContent = "<product designer>";
   document.querySelector(".intro-card").textContent = strings.intro;
 
   document.querySelectorAll("[data-copy]").forEach((element) => {

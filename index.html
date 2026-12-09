@@ -15,54 +15,51 @@
   <body data-asset-root="./public/assets/concepts/">
     <main aria-labelledby="hero-name">
       <section class="hero" aria-label="Знакомство">
-      <header class="site-header">
-        <nav class="socials" aria-label="Социальные сети">
-          <a class="icon-link" href="#" data-placeholder-link aria-label="HeadHunter — ссылка скоро появится" title="HeadHunter">
-            <img src="./public/assets/hh.svg" alt="" width="44" height="44" />
-          </a>
-          <a class="icon-link" href="#" data-placeholder-link aria-label="Сетка — ссылка скоро появится" title="Сетка">
-            <img src="./public/assets/setka.svg" alt="" width="44" height="44" />
-          </a>
-          <a class="icon-link" href="#" data-placeholder-link aria-label="LinkedIn — ссылка скоро появится" title="LinkedIn">
-            <img src="./public/assets/linkedin.svg" alt="" width="44" height="44" />
-          </a>
-          <a class="icon-link" href="#" data-placeholder-link aria-label="Telegram — ссылка скоро появится" title="Telegram">
-            <img src="./public/assets/telegram.svg" alt="" width="44" height="44" />
-          </a>
-        </nav>
+        <h1 class="visually-hidden" id="hero-name">Виктория Портнова</h1>
+        <header class="site-header">
+          <nav class="socials" aria-label="Социальные сети">
+            <a class="icon-link" href="#" data-placeholder-link aria-label="HeadHunter — ссылка скоро появится" title="HeadHunter">
+              <img src="./public/assets/hh.svg" alt="" width="44" height="44" />
+            </a>
+            <a class="icon-link" href="#" data-placeholder-link aria-label="Сетка — ссылка скоро появится" title="Сетка">
+              <img src="./public/assets/setka.svg" alt="" width="44" height="44" />
+            </a>
+            <a class="icon-link" href="#" data-placeholder-link aria-label="LinkedIn — ссылка скоро появится" title="LinkedIn">
+              <img src="./public/assets/linkedin.svg" alt="" width="44" height="44" />
+            </a>
+            <a class="icon-link" href="#" data-placeholder-link aria-label="Telegram — ссылка скоро появится" title="Telegram">
+              <img src="./public/assets/telegram.svg" alt="" width="44" height="44" />
+            </a>
+          </nav>
 
-        <nav class="primary-nav" aria-label="Основная навигация">
-          <a href="#concepts" data-copy="concepts">Концепты</a>
-          <a href="#" data-placeholder-link data-copy="cases">Кейсы</a>
-          <a href="#" data-placeholder-link data-copy="about">Обо мне</a>
-          <a href="#" data-placeholder-link data-copy="contacts">Контакты</a>
-        </nav>
+          <nav class="primary-nav" aria-label="Основная навигация">
+            <a href="#concepts" data-copy="concepts">Концепты</a>
+            <a href="#" data-placeholder-link data-copy="cases">Кейсы</a>
+            <a href="#" data-placeholder-link data-copy="about">Обо мне</a>
+            <a href="#" data-placeholder-link data-copy="contacts">Контакты</a>
+          </nav>
 
-        <div class="header-actions">
-          <a class="resume-button" href="#" data-placeholder-link data-copy="resume">Скачать резюме</a>
-          <button class="language-switch" type="button" aria-label="Switch language to English" aria-live="polite">
-            <span class="language-label">Russian</span>
-          </button>
+          <div class="header-actions">
+            <a class="resume-button" href="#" data-placeholder-link data-copy="resume">Скачать резюме</a>
+            <button class="language-switch" type="button" aria-label="Switch language to English" aria-live="polite">
+              <span class="language-label">Russian</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="intro" aria-label="Знакомство">
+          <p class="intro-card" data-copy="intro">
+            Проектирую понятные интерфейсы для [тип продуктов или сфера]. Помогаю пользователям решать задачи, а командам — превращать сложные сценарии в последовательный продуктовый опыт
+          </p>
+        </section>
+
+        <div class="portrait">
+          <div class="portrait-image" aria-hidden="true">
+            <img src="./public/assets/avatar.webp" alt="" width="800" height="567" loading="eager" decoding="async" fetchpriority="high" />
+          </div>
         </div>
-      </header>
 
-      <section class="intro" aria-label="Знакомство">
-        <p class="intro-card" data-copy="intro">
-          Проектирую понятные интерфейсы для [тип продуктов или сфера]. Помогаю пользователям решать задачи, а командам — превращать сложные сценарии в последовательный продуктовый опыт
-        </p>
-      </section>
-
-      <div class="portrait">
-        <div class="portrait-image" aria-hidden="true">
-          <img src="./public/assets/avatar.webp" alt="" width="800" height="567" loading="eager" decoding="async" fetchpriority="high" />
-        </div>
-        <div class="intro-copy">
-          <h1 id="hero-name">Виктория Портнова</h1>
-          <p class="role">&lt;product designer&gt;</p>
-        </div>
-      </div>
-
-      <p class="toast" role="status" aria-live="polite"></p>
+        <p class="toast" role="status" aria-live="polite"></p>
       </section>
 
       <section class="concepts-section" id="concepts" aria-labelledby="concepts-heading">
