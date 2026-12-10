@@ -34,8 +34,24 @@ const copy = {
 const languageSwitch = document.querySelector(".language-switch");
 const languageLabel = document.querySelector(".language-label");
 const toast = document.querySelector(".toast");
+const portraitVideo = document.querySelector(".portrait-video");
 let language = localStorage.getItem("portfolio-language") || "ru";
 let toastTimer;
+
+if (portraitVideo) {
+  const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const syncPortraitMotion = () => {
+    if (motionPreference.matches) {
+      portraitVideo.pause();
+      portraitVideo.removeAttribute("autoplay");
+    } else {
+      portraitVideo.setAttribute("autoplay", "");
+      portraitVideo.play().catch(() => {});
+    }
+  };
+  syncPortraitMotion();
+  motionPreference.addEventListener("change", syncPortraitMotion);
+}
 
 function setLanguage(nextLanguage) {
   language = nextLanguage;

@@ -55,7 +55,22 @@
 
         <div class="portrait">
           <div class="portrait-image" aria-hidden="true">
-            <img src="./public/assets/avatar.webp" alt="" width="800" height="567" loading="eager" decoding="async" fetchpriority="high" />
+            <video
+              class="portrait-video"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="auto"
+              poster="./public/assets/avatar-poster.jpg"
+              tabindex="-1"
+              controlslist="nodownload noplaybackrate noremoteplayback"
+              disablepictureinpicture
+              disableremoteplayback
+              aria-hidden="true"
+            >
+              <source src="./public/assets/avatar.mp4" type="video/mp4" />
+            </video>
           </div>
         </div>
 
