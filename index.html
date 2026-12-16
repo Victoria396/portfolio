@@ -34,7 +34,7 @@
 
           <nav class="primary-nav" aria-label="Основная навигация">
             <a href="#concepts" data-copy="concepts">Концепты</a>
-            <a href="#" data-placeholder-link data-copy="cases">Кейсы</a>
+            <a href="#cases" data-copy="cases">Кейсы</a>
             <a href="#" data-placeholder-link data-copy="about">Обо мне</a>
             <a href="#" data-placeholder-link data-copy="contacts">Контакты</a>
           </nav>
@@ -83,6 +83,38 @@
           <div class="concepts-marquee__track" data-concepts-marquee></div>
         </div>
         <a class="concepts-button" href="./concepts/" data-copy="viewConcepts">Смотреть все концепты</a>
+      </section>
+
+      <section class="cases-section" id="cases" aria-labelledby="cases-heading">
+        <h2 class="concepts-heading" id="cases-heading" data-copy="casesHeading">Кейсы</h2>
+        <div class="cases-list">
+          <a class="case-card" href="./cases/?id=1" target="_blank" rel="noopener noreferrer" aria-label="Открыть кейс 1 в новой вкладке">
+            <div class="case-card__visual"><img src="./public/assets/cases/case-cover.png" alt="" loading="lazy" /></div>
+            <span class="case-card__action"><span data-copy="caseView">Смотреть</span><span aria-hidden="true">↗</span></span>
+            <div class="case-card__content">
+              <h3 data-copy="caseTitle1">CRM-система для управления лидами</h3>
+              <p data-copy="caseSummary1">Количество потерянных обращений снизилось, а команда стала быстрее отвечать клиентам. Здесь появятся подробности проекта и результаты исследования.</p>
+            </div>
+          </a>
+
+          <a class="case-card" href="./cases/?id=2" target="_blank" rel="noopener noreferrer" aria-label="Открыть кейс 2 в новой вкладке">
+            <div class="case-card__visual"><img src="./public/assets/cases/case-cover.png" alt="" loading="lazy" /></div>
+            <span class="case-card__action"><span data-copy="caseView">Смотреть</span><span aria-hidden="true">↗</span></span>
+            <div class="case-card__content">
+              <h3 data-copy="caseTitle2">Мобильное приложение для рецептов</h3>
+              <p data-copy="caseSummary2">Новый способ находить рецепты и планировать готовку. Описание задачи, процесса и итогов будет добавлено позже.</p>
+            </div>
+          </a>
+
+          <a class="case-card" href="./cases/?id=3" target="_blank" rel="noopener noreferrer" aria-label="Открыть кейс 3 в новой вкладке">
+            <div class="case-card__visual"><img src="./public/assets/cases/case-cover.png" alt="" loading="lazy" /></div>
+            <span class="case-card__action"><span data-copy="caseView">Смотреть</span><span aria-hidden="true">↗</span></span>
+            <div class="case-card__content">
+              <h3 data-copy="caseTitle3">Личный кабинет сервиса здоровья</h3>
+              <p data-copy="caseSummary3">Концепция сервиса помогает пользователям лучше понимать свои привычки. Полный кейс с решениями и метриками появится здесь.</p>
+            </div>
+          </a>
+        </div>
       </section>
     </main>
     <script src="./concepts.js" defer></script>

@@ -311,6 +311,74 @@ a { color: inherit; text-decoration: none; }
   background: var(--paper);
 }
 
+.cases-section {
+  padding: 0 0 72px;
+  background: var(--paper);
+}
+
+.cases-list {
+  display: grid;
+  gap: 48px;
+  margin: 32px var(--page-gutter) 0;
+}
+
+.case-card {
+  position: relative;
+  display: block;
+  overflow: visible;
+  border-radius: 8px;
+  color: var(--ink);
+}
+
+.case-card__visual {
+  height: clamp(280px, 42vw, 590px);
+  overflow: hidden;
+  border-radius: 8px 8px 0 0;
+  background: #bce9fa;
+}
+
+.case-card__visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 320ms ease;
+}
+
+.case-card__content {
+  display: grid;
+  gap: 10px;
+  min-height: 150px;
+  padding: 40px 32px 32px;
+  border-radius: 0 0 8px 8px;
+  background: var(--surface);
+}
+
+.case-card__content h3 { margin: 0; font-size: 24px; line-height: 1.25; }
+.case-card__content p { margin: 0; font-size: 16px; line-height: 1.5; }
+
+.case-card__action {
+  position: absolute;
+  top: calc(clamp(280px, 42vw, 590px) - 48px);
+  right: 16px;
+  z-index: 1;
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 28px;
+  border: 1.5px solid var(--accent);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--accent);
+  font-size: 16px;
+  transition: color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+.case-card:hover .case-card__visual img { transform: scale(1.025); }
+.case-card:hover .case-card__action { background: var(--accent); color: #fff; transform: translateY(-2px); }
+.case-card:focus-visible { outline: 3px solid #2b65c9; outline-offset: 5px; }
+
 .concepts-heading {
   margin: 0 var(--page-gutter);
   font-size: 32px;
@@ -387,6 +455,13 @@ a { color: inherit; text-decoration: none; }
   .concepts-set { gap: 12px; padding-right: 12px; }
   .concept-card { width: min(82vw, 560px); }
   .concepts-button { min-height: 44px; margin-top: 24px; font-size: 14px; }
+  .cases-section { padding-bottom: 48px; }
+  .cases-list { gap: 28px; margin-top: 24px; }
+  .case-card__visual { height: clamp(220px, 60vw, 360px); }
+  .case-card__content { min-height: 0; gap: 8px; padding: 36px 18px 22px; }
+  .case-card__content h3 { font-size: 19px; }
+  .case-card__content p { font-size: 14px; }
+  .case-card__action { top: calc(clamp(220px, 60vw, 360px) - 36px); right: 10px; min-height: 40px; gap: 12px; padding: 9px 18px; font-size: 13px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

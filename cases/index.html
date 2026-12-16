@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fffaf4" />
+    <meta name="description" content="Кейс портфолио Виктории Портновой." />
+    <title>Кейс — Виктория Портнова</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="./case-page.css" />
+    <script src="./case-page.js" defer></script>
+  </head>
+  <body>
+    <main class="case-page" data-case-id="1">
+      <header class="case-page__header">
+        <a href="../index.html#cases" class="case-page__back" data-case-copy="back">← Все кейсы</a>
+        <button class="language-switch" type="button" aria-label="Switch language to English"><span class="language-label">Russian</span></button>
+      </header>
+      <p class="case-page__eyebrow" data-case-copy="eyebrow">Портфолио · продуктовый дизайн</p>
+      <h1 class="case-page__title" data-case-field="title">CRM-система для управления лидами</h1>
+      <p class="case-page__lead" data-case-field="summary"></p>
+      <img class="case-page__cover" src="../public/assets/cases/case-cover.png" alt="" />
+      <section class="case-page__section">
+        <h2 data-case-copy="overviewTitle">Обзор проекта</h2>
+        <p data-case-field="overview"></p>
+      </section>
+      <div class="case-page__columns">
+        <section class="case-page__section"><h2 data-case-copy="challengeTitle">Задача</h2><p data-case-field="challenge"></p></section>
+        <section class="case-page__section"><h2 data-case-copy="approachTitle">Подход</h2><p data-case-field="approach"></p></section>
+      </div>
+      <section class="case-page__result"><h2 data-case-copy="resultTitle">Результат</h2><p data-case-field="result"></p></section>
+    </main>
+  </body>
+</html>
