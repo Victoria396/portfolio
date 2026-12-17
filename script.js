@@ -7,8 +7,14 @@ const copy = {
     concepts: "Концепты",
     cases: "Кейсы",
     about: "Обо мне",
+    experience: "Мой опыт",
     contacts: "Контакты",
     resume: "Скачать резюме",
+    aboutLead: "Продуктовый UX/UI-дизайнер с опытом 4+ года",
+    aboutText: "Проектирую web- и mobile-продукты для B2B, CRM и медиа — от исследования и пользовательских сценариев до дизайн-системы и handoff. Соединяю пользовательские задачи с бизнес-метриками, работаю в тесной связке с продуктом, разработкой и редакцией. Начинала с вёрстки, поэтому учитываю технические ограничения и готовлю макеты, которые можно реализовать без лишних доработок.",
+    aboutNote: "Автоматизирую рутину команды AI-инструментами: редакция экономит около 30 часов в неделю.",
+    footerHeading: "Давайте обсудим ваш следующий проект →",
+    emailMe: "Написать на почту",
     conceptsHeading: "Концепты",
     viewConcepts: "Смотреть все концепты",
     casesHeading: "Кейсы",
@@ -30,8 +36,14 @@ const copy = {
     concepts: "Concepts",
     cases: "Case studies",
     about: "About me",
+    experience: "Experience",
     contacts: "Contact",
     resume: "Download résumé",
+    aboutLead: "Product UX/UI designer with 4+ years of experience",
+    aboutText: "I design web and mobile products for B2B, CRM, and media, from research and user journeys to design systems and handoff. I connect user needs with business metrics and collaborate closely with product, engineering, and editorial teams. Having started in frontend development, I account for technical constraints and create designs that are ready to build.",
+    aboutNote: "I automate team workflows with AI tools: the editorial team saves around 30 hours a week.",
+    footerHeading: "Let’s discuss your next project →",
+    emailMe: "Email me",
     conceptsHeading: "Concepts",
     viewConcepts: "See all concepts",
     casesHeading: "Case studies",
@@ -102,6 +114,7 @@ function showPlaceholder() {
 
 languageSwitch.addEventListener("click", () => setLanguage(language === "ru" ? "en" : "ru"));
 setLanguage(language);
+document.querySelectorAll("[data-current-year]").forEach((element) => { element.textContent = new Date().getFullYear(); });
 
 document.querySelectorAll("[data-placeholder-link]").forEach((link) => {
   link.addEventListener("click", (event) => {

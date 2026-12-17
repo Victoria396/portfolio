@@ -69,6 +69,10 @@
     document.querySelector(".case-page__back").textContent = language.value === "ru" ? "← Все кейсы" : "← All case studies";
     languageLabel.textContent = language.value === "ru" ? "Russian" : "English";
     languageButton.setAttribute("aria-label", language.value === "ru" ? "Switch language to English" : "Переключить язык на русский");
+    const chrome = language.value === "ru"
+      ? { concepts: "Концепты", cases: "Кейсы", about: "Обо мне", experience: "Мой опыт", contacts: "Контакты", footerHeading: "Давайте обсудим ваш следующий проект →", emailMe: "Написать на почту" }
+      : { concepts: "Concepts", cases: "Case studies", about: "About me", experience: "Experience", contacts: "Contact", footerHeading: "Let’s discuss your next project →", emailMe: "Email me" };
+    document.querySelectorAll("[data-chrome]").forEach((element) => { element.textContent = chrome[element.dataset.chrome]; });
 
     const content = document.querySelector("#case-content");
     content.replaceChildren();
@@ -98,4 +102,5 @@
   } else {
     render();
   }
+  document.querySelectorAll("[data-current-year]").forEach((element) => { element.textContent = new Date().getFullYear(); });
 })();

@@ -14,10 +14,14 @@
     <script src="./case-page.js" defer></script>
   </head>
   <body>
+    <header class="shared-header">
+      <a class="shared-logo" href="../index.html">Виктория Портнова</a>
+      <nav class="primary-nav" aria-label="Основная навигация"><a href="../index.html#concepts" data-chrome="concepts">Концепты</a><a href="../index.html#cases" data-chrome="cases">Кейсы</a><a href="../index.html#about" data-chrome="about">Обо мне</a><a href="../index.html#experience" data-chrome="experience">Мой опыт</a><a href="../index.html#contacts" data-chrome="contacts">Контакты</a></nav>
+      <button class="language-switch" type="button" aria-label="Switch language to English"><span class="language-label">Russian</span></button>
+    </header>
     <main class="case-page" data-case-id="1">
       <header class="case-page__header">
         <a href="../index.html#cases" class="case-page__back" data-case-copy="back">← Все кейсы</a>
-        <button class="language-switch" type="button" aria-label="Switch language to English"><span class="language-label">Russian</span></button>
       </header>
       <p class="case-page__eyebrow" data-case-copy="eyebrow">Портфолио · продуктовый дизайн</p>
       <h1 class="case-page__title" data-case-field="title">CRM-система для управления лидами</h1>
@@ -25,5 +29,6 @@
       <img class="case-page__cover" src="../public/assets/cases/case-cover.png" alt="" />
       <div class="case-page__content" id="case-content"></div>
     </main>
+    <footer class="site-footer" id="contacts"><h2 data-chrome="footerHeading">Давайте обсудим ваш следующий проект →</h2><div class="footer-actions"><a href="mailto:viktorya.portnova396@gmail.com" data-chrome="emailMe">Написать на почту</a><a href="https://t.me/victoria396" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div><p class="footer-name">Виктория Портнова · Product Designer</p><a href="tel:+79236606080">+7 923 660-60-80</a><small>© <span data-current-year></span> Victoria Portnova</small></footer>
   </body>
 </html>
