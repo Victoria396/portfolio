@@ -1,7 +1,7 @@
 (() => {
   const copy = {
-    ru: { back: "← На главную", heading: "Концепты", nav: "Концепты", switchLabel: "Switch language to English", language: "Russian", concepts: "Концепты", cases: "Кейсы", about: "Обо мне", experience: "Мой опыт", contacts: "Контакты", footerHeading: "Давайте обсудим ваш следующий проект →", emailMe: "Написать на почту" },
-    en: { back: "← Home", heading: "Concepts", nav: "Concepts", switchLabel: "Переключить язык на русский", language: "English", concepts: "Concepts", cases: "Case studies", about: "About me", experience: "Experience", contacts: "Contact", footerHeading: "Let’s discuss your next project →", emailMe: "Email me" },
+    ru: { back: "← На главную", heading: "Концепты", nav: "Концепты", switchLabel: "Switch language to English", language: "Russian", concepts: "Концепты", cases: "Кейсы", about: "Обо мне", experience: "Мой опыт", contacts: "Контакты", footerHeading: "Давайте обсудим ваш проект", emailMe: "Написать на почту" },
+    en: { back: "← Home", heading: "Concepts", nav: "Concepts", switchLabel: "Переключить язык на русский", language: "English", concepts: "Concepts", cases: "Case studies", about: "About me", experience: "Experience", contacts: "Contact", footerHeading: "Let’s discuss your project", emailMe: "Email me" },
   };
 
   const switchButton = document.querySelector(".language-switch");
