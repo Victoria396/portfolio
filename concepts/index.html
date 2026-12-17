@@ -13,11 +13,13 @@
     <link rel="stylesheet" href="./concepts-page.css" />
     <script src="../concepts.js" defer></script>
     <script src="./concepts-page.js" defer></script>
+    <script src="../menu.js" defer></script>
   </head>
   <body class="concepts-page-body" data-asset-root="../public/assets/concepts/">
     <header class="shared-header">
       <a class="shared-logo" href="../index.html">Виктория Портнова</a>
-      <nav class="primary-nav" aria-label="Основная навигация"><a href="../index.html#concepts" data-chrome="concepts">Концепты</a><a href="../index.html#cases" data-chrome="cases">Кейсы</a><a href="../index.html#about" data-chrome="about">Обо мне</a><a href="../index.html#experience" data-chrome="experience">Мой опыт</a><a href="../index.html#contacts" data-chrome="contacts">Контакты</a></nav>
+      <nav class="primary-nav" id="main-navigation" aria-label="Основная навигация"><a href="../index.html#concepts" data-chrome="concepts">Концепты</a><a href="../index.html#cases" data-chrome="cases">Кейсы</a><a href="../index.html#about" data-chrome="about">Обо мне</a><a href="../index.html#experience" data-chrome="experience">Мой опыт</a><a href="../index.html#contacts" data-chrome="contacts">Контакты</a></nav>
+      <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span><span></span></button>
       <button class="language-switch" type="button" aria-label="Switch language to English"><span class="language-label">Russian</span></button>
     </header>
     <main class="concepts-page" aria-labelledby="concepts-page-heading">

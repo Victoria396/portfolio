@@ -11,6 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./styles.css" />
     <script src="./script.js" defer></script>
+    <script src="./menu.js" defer></script>
   </head>
   <body data-asset-root="./public/assets/concepts/">
     <main aria-labelledby="hero-name">
@@ -32,13 +33,14 @@
             </a>
           </nav>
 
-          <nav class="primary-nav" aria-label="Основная навигация">
+          <nav class="primary-nav" id="main-navigation" aria-label="Основная навигация">
             <a href="#concepts" data-copy="concepts">Концепты</a>
             <a href="#cases" data-copy="cases">Кейсы</a>
             <a href="#about" data-copy="about">Обо мне</a>
             <a href="#experience" data-copy="experience">Мой опыт</a>
             <a href="#contacts" data-copy="contacts">Контакты</a>
           </nav>
+          <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span><span></span></button>
 
           <div class="header-actions">
             <a class="resume-button" href="./public/assets/resume.pdf" target="_blank" rel="noopener noreferrer" data-copy="resume">Скачать резюме</a>

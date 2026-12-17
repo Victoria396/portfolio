@@ -572,6 +572,22 @@ img, video { max-width: 100%; }
   .case-page__cover { aspect-ratio: 4 / 3; object-fit: cover; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.menu-toggle { display: none; }
+@media (hover: none), (pointer: coarse), (max-width: 760px) {
+  .site-header, .shared-header { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; padding: 10px 14px; }
+  .site-header .socials { margin-right: auto; }
+  .site-header .header-actions { display: flex; align-items: center; gap: 8px; }
+  .shared-header .shared-logo { margin-right: auto; }
+  .menu-toggle { display: grid; width: 42px; height: 42px; flex: 0 0 42px; place-content: center; gap: 5px; padding: 8px; border: 0; border-radius: 8px; background: var(--surface); cursor: pointer; }
+  .menu-toggle span { display: block; width: 20px; height: 2px; border-radius: 2px; background: var(--ink); transition: transform 180ms ease, opacity 180ms ease; }
+  .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(7px) rotate(45deg); }
+  .menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-7px) rotate(-45deg); }
+  .site-header .primary-nav, .shared-header .primary-nav { display: none; order: 5; width: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 8px; border-radius: 12px; white-space: normal; }
+  .site-header .primary-nav.is-open, .shared-header .primary-nav.is-open { display: flex; }
+  .primary-nav a { padding: 12px; }
+}
 :root { --section-space: clamp(56px, 7vw, 104px); --content-gap: clamp(20px, 3vw, 40px); }
 .page-section { padding-block: var(--section-space); }
 .page-section > .concepts-heading { margin-bottom: var(--content-gap); font-size: clamp(30px, 4vw, 52px); }
