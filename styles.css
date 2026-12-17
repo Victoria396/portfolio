@@ -515,3 +515,17 @@ a { color: inherit; text-decoration: none; }
   .concepts-marquee__track { animation: none; transform: none; }
   .concepts-set[aria-hidden="true"] { display: none; }
 }
+
+/* Shared visual language */
+:root { --paper: #fffaf4; --ink: #282828; --surface: #f0f0f6; --accent: #b12d22; }
+.shared-header { min-height: 84px; background: var(--paper); }
+.primary-nav { background: var(--surface); border-radius: 999px; }
+.page-section { background: var(--paper); }
+.experience-section { background: var(--surface); color: var(--ink); }
+.experience-item { border-color: rgb(40 40 40 / 18%); }
+.experience-item summary span:first-child, .experience-item summary span:nth-child(3), .experience-item > p { color: #666; }
+.site-footer { background: var(--paper); border-top: 1px solid rgb(40 40 40 / 14%); }
+.footer-contact { margin: 0; font-size: clamp(18px, 2vw, 24px); }
+.footer-contact a { text-decoration: underline; text-underline-offset: 4px; }
+.footer-contact a:hover { color: var(--accent); }
+@media (max-width: 680px) { .shared-header { background: var(--paper); } .footer-contact { overflow-wrap: anywhere; } }
